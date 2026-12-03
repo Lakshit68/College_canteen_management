@@ -17,6 +17,8 @@ def test_format_inr_indian_grouping_and_rounding() -> None:
     assert format_inr(-125000) == "-₹1,25,000"
 
 
+
+
 def test_all_dashboard_sections_render_cleanly() -> None:
     """Every navigation section renders without exceptions on the sample dataset."""
     at = AppTest.from_file("app.py", default_timeout=15)
