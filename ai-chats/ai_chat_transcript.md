@@ -10,6 +10,7 @@ This file contains the exported conversation history between the user and the AI
 
 ## 1\. Problem Statement
 
+
 I selected this problem after discussing daily canteen operations with Deepak, who manages the college canteen.
 
 During our discussion, I understood that managing food quantities according to daily customer demand can be difficult.
