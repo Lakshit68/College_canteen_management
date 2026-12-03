@@ -2,7 +2,7 @@
 
 A lightweight, interactive Streamlit dashboard for analyzing college canteen food sales, tracking leftover quantities, identifying peak demand time slots, and generating plain-language preparation recommendations from CSV records.
 
-> **Data Note:** The included [`data.csv`](data.csv) contains **20 overview records provided by the canteen worker** "Deepak" covering 5 food items across 4 time slots on `2026-11-30`. All outputs below reflect those overview records.
+> **Data Note:** The included [`data.csv`](data.csv) contains **20 overview records provided by the canteen worker** "Deepak" covering 5 food items across 4 time slots on `2026-11-30`. All outputs below reflect those overview records. More details of data collection is mentioned in fieldwork.md
 
 
 ---
