@@ -82,7 +82,7 @@ The main features will include:
 
 ## 5. Dataset
 
-The initial prototype contains 20 demonstration records covering five food items across four time slots.
+The initial prototype contains 20 records covering five food items across four time slots.
 
 The dataset includes:
 
