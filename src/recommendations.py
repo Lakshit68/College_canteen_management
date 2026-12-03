@@ -9,9 +9,9 @@ from src.analytics import get_best_selling_item, get_item_performance
 from src.data_loader import VALID_TIME_SLOTS
 
 RECOMMENDATION_DISCLAIMER = (
-    "Note: These recommendations are calculated solely from the available sample/demonstration "
-    "data using simple rules. They are meant as helpful guidance for planning and are not "
-    "guaranteed predictions of future daily demand."
+    "Note: These recommendations are calculated solely from the available overview data provided "
+    "by the canteen worker using simple rules. They are meant as helpful guidance for planning "
+    "and are not guaranteed predictions of future daily demand."
 )
 
 RECOMMENDATION_COLUMNS: List[str] = [
@@ -217,7 +217,7 @@ def build_recommendation_report(
     df: pd.DataFrame,
     thresholds: Optional[RecommendationThresholds] = None,
 ) -> Dict[str, Any]:
-    """Return recommendations together with the demonstration-data disclaimer."""
+    """Return recommendations together with the overview-data disclaimer."""
     recommendations_df = generate_prep_recommendations(df, thresholds=thresholds)
     return {
         "recommendations": recommendations_df,

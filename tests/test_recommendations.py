@@ -37,7 +37,7 @@ def test_recommendations_structure_and_disclaimer(canteen_df: pd.DataFrame) -> N
         assert recs[col].map(lambda val: isinstance(val, str) and len(val.strip()) > 0).all()
 
     disclaimer = report["disclaimer"].lower()
-    assert "sample" in disclaimer or "demonstration" in disclaimer
+    assert "overview data" in disclaimer or "canteen worker" in disclaimer
     assert "not guaranteed" in disclaimer
     assert recs.attrs.get("disclaimer") == RECOMMENDATION_DISCLAIMER
 

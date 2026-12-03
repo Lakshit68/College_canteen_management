@@ -2,7 +2,7 @@
 
 A lightweight, interactive Streamlit dashboard for analyzing college canteen food sales, tracking leftover quantities, identifying peak demand time slots, and generating plain-language preparation recommendations from CSV records.
 
-> **Demonstration Data Notice:** The included [`data.csv`](data.csv) contains **20 simulated demonstration records** (5 food items across 4 time slots on `2026-11-30`) created for development and testing. All sample outputs below reflect only those demonstration records.
+> **Data Note:** The included [`data.csv`](data.csv) contains **20 overview records provided by the canteen worker** (Deepak) covering 5 food items across 4 time slots on `2026-11-30`. All outputs below reflect those overview records.
 
 ---
 
@@ -66,7 +66,7 @@ College_Canteen_management/
 ├── README.md
 ├── requirements.txt
 ├── app.py                      # Complete Streamlit dashboard application
-├── data.csv                    # 20-row demonstration dataset (do not treat as live production data)
+├── data.csv                    # 20-row overview dataset provided by the canteen worker
 ├── research.md                 # Primary & secondary research notes
 ├── fieldwork.md                # On-site canteen fieldwork notes
 ├── docs/
@@ -143,11 +143,11 @@ Duplicate `(date, time_slot, item)` combinations, missing values, negative numbe
 
 ---
 
-## 10. Sample Analytics Output (From Current Demonstration Dataset)
+## 10. Sample Analytics Output (From Worker Overview Dataset)
 
-The metrics below are dynamically calculated from the **20 demonstration records** in [`data.csv`](data.csv) (`2026-11-30`):
+The metrics below are dynamically calculated from the **20 overview records provided by the canteen worker** in [`data.csv`](data.csv) (`2026-11-30`):
 
-### Overall KPIs (Demonstration Data)
+### Overall KPIs (Overview Data)
 
 | Metric | Value |
 | :--- | :--- |
@@ -160,7 +160,7 @@ The metrics below are dynamically calculated from the **20 demonstration records
 | **Highest Leftover Item** | `Patties` (`53` leftover · `48.2%`) |
 | **Peak Sales Time Slot** | `1-2 PM` (`132` units sold · `₹4,250` revenue) |
 
-### Item-Wise Summary (Demonstration Data)
+### Item-Wise Summary (Overview Data)
 
 | Food Item | Available | Sold | Leftover | Revenue | Leftover % |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -170,7 +170,7 @@ The metrics below are dynamically calculated from the **20 demonstration records
 | `Cold Coffee` | 85 | 54 | 31 | ₹2,160 | 36.5% |
 | `Sandwich` | 90 | 49 | 41 | ₹1,960 | 45.6% |
 
-### Time-Slot Summary (Demonstration Data)
+### Time-Slot Summary (Overview Data)
 
 | Time Slot | Available | Sold | Leftover | Revenue | Leftover % |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -209,7 +209,7 @@ All screenshots below were captured from the live running Streamlit dashboard (`
 
 ## 12. Limitations
 
-- **Demonstration Dataset Scope:** The default [`data.csv`](data.csv) contains 20 simulated sample records for a single date (`2026-11-30`), so insights do not yet capture multi-week or seasonal trends.
+- **Overview Dataset Scope:** The default [`data.csv`](data.csv) contains 20 overview records provided by the canteen worker for a single date (`2026-11-30`), so insights do not yet capture multi-week or seasonal trends.
 - **Rule-Based Guidance (Not Predictive ML):** Recommendations rely on configurable percentage thresholds rather than historical demand forecasting; they are planning aids, not guaranteed predictions.
 - **Fixed Time Slots:** Validation enforces the four canteen slots (`9-10 AM`, `11-12 AM`, `1-2 PM`, `3-4 PM`).
 - **Session-Only Uploads:** Uploaded CSV files are processed in memory for the current session and are not persisted to a database.

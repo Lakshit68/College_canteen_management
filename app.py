@@ -241,11 +241,11 @@ def load_active_dataset() -> Optional[pd.DataFrame]:
     st.sidebar.markdown("### Data Source")
     source_choice = st.sidebar.radio(
         "Choose dataset",
-        options=("Demonstration Dataset (data.csv)", "Upload CSV File"),
+        options=("Overview Dataset (data.csv)", "Upload CSV File"),
         label_visibility="collapsed",
     )
 
-    is_demo = source_choice == "Demonstration Dataset (data.csv)"
+    is_demo = source_choice == "Overview Dataset (data.csv)"
     result: Optional[ValidationResult] = None
 
     if is_demo:
@@ -261,7 +261,7 @@ def load_active_dataset() -> Optional[pd.DataFrame]:
         if uploaded_file is None:
             st.info(
                 "Upload a CSV file in the sidebar to analyze your own records, "
-                "or switch back to the Demonstration Dataset."
+                "or switch back to the Overview Dataset."
             )
             st.caption(f"Required columns: `{', '.join(REQUIRED_COLUMNS)}`")
             return None
@@ -927,8 +927,8 @@ def main() -> None:
 
     if st.session_state.get("using_demo_data", True):
         st.info(
-            "Demonstration Data Notice: You are viewing simulated demonstration records from "
-            "`data.csv`. All metrics, charts, and recommendations reflect only the currently "
+            "Overview Data Notice: You are viewing overview records provided by the canteen worker "
+            "from `data.csv`. All metrics, charts, and recommendations reflect only the currently "
             "filtered records."
         )
     else:
