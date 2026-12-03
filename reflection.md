@@ -7,6 +7,7 @@
 
 ## 2. What I Would Cut
 
+
 - I would remove unnecessary features and focus more on sales analysis, leftovers and useful recommendations.
 
 ## 3. Where AI Helped
