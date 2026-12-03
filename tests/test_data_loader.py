@@ -70,6 +70,8 @@ def test_same_item_and_slot_on_different_dates_is_valid() -> None:
     assert len(result.data) == 2
 
 
+
+
 def test_missing_required_columns_rejected() -> None:
     """Missing required columns produce a clear error listing what is missing."""
     csv_text = "\n".join(
