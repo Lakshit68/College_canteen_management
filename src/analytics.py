@@ -8,6 +8,7 @@ import pandas as pd
 from src.data_loader import VALID_TIME_SLOTS
 
 
+
 def _safe_leftover_percentage(leftover: pd.Series, available: pd.Series) -> pd.Series:
     """Compute (leftover / available) * 100 safely, returning 0.0 when available is 0."""
     avail_float = available.astype(float)
